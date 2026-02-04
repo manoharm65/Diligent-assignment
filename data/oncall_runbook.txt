@@ -1,0 +1,11 @@
+On-Call Runbook
+
+P1 Incident Steps:
+1) Acknowledge the alert.
+2) Assess blast radius and customer impact.
+3) Mitigate: rollback, feature-flag off, scale resources, or hotfix.
+4) Communicate in the incident channel every 30 minutes.
+5) After resolution, write a post-incident review within 2 business days.
+
+Escalation:
+- If mitigation is not found in 30 minutes, escalate to the service owner.
