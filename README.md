@@ -73,6 +73,3 @@ streamlit run app.py
 
 Open the URL printed by Streamlit (usually `http://localhost:8501`).
 
-## Tips
-- If you change `EMBEDDING_MODEL`, re-ingest into a fresh index (dimension must match).
-- Keep sensitive docs in a private Pinecone project/namespace.
